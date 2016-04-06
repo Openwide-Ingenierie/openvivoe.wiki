@@ -32,11 +32,14 @@ As you may have seen in the configuration file other groups in vivoe-mib.conf fi
 
 ### Configure sources
 Sources' groups have two keys: one to describe the channel `channelUserDesc`, and one to configure the Gstreamer pipeline it should used to retrieve the video. As an example if you simply want openvivoe to get the video from the webcam connected to your device, and encode it to MPEG-4 simply set `gst_source` to : 
+
 `gst_source=v4l2src device=/dev/video ! avenc_mpeg4`
 
 ### Configure receivers
 As sources, receivers only have to keys. The first one `defaultReceiveIP` is used to set the multicast address that the device should start listening right after start-up. The second one `gst_sink` is used to specify the Gstreamer command line to use to sink the received stream. As an example, if you want your device to listen to `239.192.1.119` on start-up and display the stream on a connected stream, you can simply set `gst_sink` to : 
+
 `gst_sink=xvimagesink`
 If you receive an encoding stream on the device, you should decode it before displaying it ( wiith JPEG2000 for example): 
+
 `gst_sink=openjpegdec ! xvimagesink`
 
