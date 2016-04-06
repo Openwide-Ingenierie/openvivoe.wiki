@@ -28,7 +28,7 @@ For the **device 1** :
 
     `[deviceInfo]
 
-    deviceDesc=device1
+    deviceUserDesc=device1
 
     deviceType=1
 
@@ -42,7 +42,7 @@ For the **device 2** :
 
     `[deviceInfo]
 
-    deviceDesc=device2
+    deviceUserDesc=device2
 
     deviceType=2
 
@@ -65,4 +65,23 @@ On device 2, to start listening to the device 1's streaming:
 And to strat desplaying the stream: 
 
 `snmpset -c private -v 2c 192.168.1.2 channelStatus.1 i 1`
+
+You should see your stream from device 1 appearing on device 2' screen!
+
+Now: here are the list of useful command to retrieve information from the MIBs of both devices:
+
+To get the content of device 1's device User Desc  : 
+
+`snmpget -c public -v 2c 192.168.1.1 deviceUserDesc`
+
+To set deviceUserDesc parameter of device 2 : 
+
+`snmpset -c private -v 2c 192.168.1.2 deviceMode i 3` 
+First set device in Maintenance Mode, and then: 
+
+`snmpset -c private -v 2c 192.168.1.2 deviceUserDesc s "new description for device 2" ` 
+
+
+
+
 
