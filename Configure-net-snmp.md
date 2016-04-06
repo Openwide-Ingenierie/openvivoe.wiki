@@ -15,6 +15,5 @@ OpenVivoe uses two configuration, so let take a look at them.
 
 `	~$ cd conf`
 	`~$ ls`
-
-
+You should see to configuration file named **vivoe-stream.conf** and **vivoe-mibs.conf**. 
 
