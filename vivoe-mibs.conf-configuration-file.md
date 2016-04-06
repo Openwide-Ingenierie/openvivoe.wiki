@@ -1,7 +1,7 @@
 #Behaviour
 This configuration file follows the rules of the [GLib's key files](https://developer.gnome.org/glib/stable/glib-Key-value-file-parser.html). It uses groups and keys to define a set of parameters the will be used by openvivoe.
 Groups are defined using brackets, key are defined by their name, first word of a line, which precede a '='. As a example we have:
-    `[Group_name]
+`[Group_name]
 key_1=foo
 key_2=bar
 key3=foo,bar`
