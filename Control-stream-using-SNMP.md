@@ -16,9 +16,22 @@ Service Providers are used to send stream through multicast, Service User are us
 
 Let's image this scenario: you have three devices:
 
-* One with a webcam, with IP: 192.168.1.1
-* One with a screen, with IP: 192.168.1.2
-* A manager
+* **device 1**: with a webcam, with IP: 192.168.1.1
+* **device 2**: with a screen, with IP: 192.168.1.2
+* **device 3**: A manager
 
-You have configured `vivoe-mibs.conf` to have device in normal Mode:
+You have configured `vivoe-mibs.conf` to have device in normal Mode: `deviceMode=1`
 
+Thus, you should have this configuration files:
+
+For the **device 1** : 
+
+    `[deviceInfo]
+
+    deviceDesc=device1
+
+    deviceMode=1 
+
+    [source_1]
+
+    gst_source=v4l2src device=/dev/video0 ! capsfilter caps="video/x-raw,width=1920,height=1080,interlace-mode=(string)progressive,framerate=(fraction)30/1" ! avenc_mpeg4`
