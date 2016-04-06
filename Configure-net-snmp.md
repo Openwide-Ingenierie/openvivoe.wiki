@@ -9,4 +9,10 @@ This page will explain you how the configuration files work.
 First, you need to configure net-snmp for OpenVivoe. Net-SNMP is the library used by VIVOE to implement SNMP, the protocol used to control the streams. SNMPv2 protcol works with a Management Information Base "MIB", which acts as a data base. VIVOE implements its own. Furthermore, Net-SNMP cames with several configuration files. To simplify the configuration we already have wrote all those files. First, create a directory ".snmp" in your home folder and copy the content of the "conf" directory in there.
 
 	~$ make $HOME/.snmp
-	~$ cp -r conf/mibs conf/s* $HOME/.snmp 
+	~$ cp -r conf/mibs conf/s* $HOME/.snmp
+
+OpenVivoe uses two configuration, so let take a look at them. 
+
+~$ cp conf
+~$ ls
+
