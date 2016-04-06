@@ -8,11 +8,12 @@ Groups are defined using brackets, key are defined by their name, first word of 
 
     key_2=bar
 
-    key3=foo,bar
+    key_3=foo,bar
 This is a group named "Group_name", containing 3 keys: "key_1", "key_2", "key_3" whith the corresponding value foo, bar and the list {foo,bar}. 
 
 #Utility for OpenVivoe
 This file has to major functions: it is used to initiate the content of the device's MIB, and to configuration the device's sources and receivers.
 
 ## Configure device's MIB
-As you should know now, openvivoe uses [SNMPv2 prtocol](https://fr.wikipedia.org/wiki/Simple_Network_Management_Protocol) to control the streams. This protocol questions a data base named Management Information Base (MIB). In our case it will be filled by this configuration file. 
+As you should know now, openvivoe uses [SNMPv2 prtocol](https://fr.wikipedia.org/wiki/Simple_Network_Management_Protocol) to control the streams. This protocol questions a data base named Management Information Base (MIB). In our case it will be filled by this configuration file. You can have a preview of openvivoe's MIB content [here](https://github.com/Openwide-Ingenierie/openvivoe/blob/master/conf/mibs/VIVOE-MIB). 
+First group is [device_info], this will be used to fill the entry Deviceinfo of the MIB. You should set the appropriate value of the key you found in this group. Besides, a comment indicates you which keys are "optional" or "mandatory", you may leave optional value blank, but if you do so with mandatory parameters, an error will occur. 
