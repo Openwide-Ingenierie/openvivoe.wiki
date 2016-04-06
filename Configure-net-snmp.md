@@ -14,7 +14,6 @@ First, you need to configure net-snmp for OpenVivoe. Net-SNMP is the library use
 OpenVivoe uses two configuration, so let take a look at them. 
 
 `~$ cd conf`
-
 `~$ ls`
 
 
