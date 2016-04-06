@@ -81,7 +81,16 @@ First set device in Maintenance Mode, and then:
 
 `snmpset -c private -v 2c 192.168.1.2 deviceUserDesc s "new description for device 2" ` 
 
+To get the content of the video format table of the device 1 : 
 
+`snmpwalk -c public -v 2c 192.168.1.1 videoFormatTable` 
 
+To get the content of the channel table of device 2 : 
+
+`snmpwalk -c public -v 2c 192.168.1.2 channelTable` 
+
+To get only the second line of the ethernet interface table of device 2 (ethernetIfTable):
+
+`snmpget -c public -v 2c 192.168.1.2 ethernetIfTable.2` 
 
 
