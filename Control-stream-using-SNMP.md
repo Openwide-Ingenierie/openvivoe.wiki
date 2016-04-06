@@ -30,8 +30,39 @@ For the **device 1** :
 
     deviceDesc=device1
 
+    deviceType=1
+
     deviceMode=1 
 
     [source_1]
 
     gst_source=v4l2src device=/dev/video0 ! capsfilter caps="video/x-raw,width=1920,height=1080,interlace-mode=(string)progressive,framerate=(fraction)30/1" ! avenc_mpeg4`
+
+For the **device 2** : 
+
+    `[deviceInfo]
+
+    deviceDesc=device2
+
+    deviceType=2
+
+    deviceMode=1 
+
+    [receiver_1]
+
+    gst_sink=avdec_mpeg4  ! xvimagesink `
+
+Then, once OpenVivoe is launched on both devices 1 and 2. We can launched the stream thanks to device 3, the **manager**. Start the streaming from device 1.
+
+`snmpset -c private -v 2c 192.168.1.1 channelStatus.1 i 1`
+
+Thus device 1 will start streaming to the multicast group: `239.192.1.1`
+
+On device 2, to start listening to the device 1's streaming: 
+
+`snmpset -c private -v 2c 192.168.1.2 channelReceiveIpAddress.1 i 1`
+
+And to strat desplaying the stream: 
+
+`snmpset -c private -v 2c 192.168.1.2 channelStatus.1 i 1`
+
