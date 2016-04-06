@@ -18,4 +18,7 @@ OpenVivoe uses two configuration, so let take a look at them.
 
 You should see to configuration file named **vivoe-stream.conf** and **vivoe-mibs.conf**. 
 The first one, will be use to restrict the format you want openvivoe to use. In "default" mode it uses the following encoding and resolutions:
-* resolution: * 576i* 720p* 1080i* 1080p
+* resolutions: 576i, 720p, 1080i, 1080p
+* encoding: RAW videos (RGB, YCbCr, Monochrome), MPEG-4, JPEG2000
+
+
