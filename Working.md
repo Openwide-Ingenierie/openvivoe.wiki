@@ -10,3 +10,5 @@ After a while, the manager will ask to the Service Provider to stop its stream. 
 
 This behavior can be illustrated with the following diagram:
 
+![openvivoe_complete_sequence_normal_mode](https://github.com/Openwide-Ingenierie/openvivoe/blob/gh-pages/assets/images/Complete_sequence_normal_mode.png)
+
