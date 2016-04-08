@@ -28,4 +28,4 @@ Besides, the redirection is really easy to be implemented using openvivoe: in th
 
 This will redirect the stream received on the receiver_1's channel to source_1's channel. The working hre is explained by the following diagram:
 
-![openv_vivoe_redirection](https://github.com/Openwide-Ingenierie/openvivoe/assets/images/m/Openwide-Ingenierie/openvivoe/assets/images/redirection_graph.png)
+![openv_vivoe_redirection](https://github.com/Openwide-Ingenierie/openvivoe/blob/gh-pages/assets/images/redirection_graph.png)
