@@ -12,3 +12,4 @@ This behavior can be illustrated with the following diagram:
 
 ![openvivoe_complete_sequence_normal_mode](https://github.com/Openwide-Ingenierie/openvivoe/blob/gh-pages/assets/images/Complete_sequence_normal_mode.png)
 
+It should be a bit clearer now. But maybe you still have questions. This other diagram will show you the same sequence but under a different point of view. Indeed, while the first diagram was show the sequence over time this provides a view of the sequence over space. We can see the two devices and a part of their 
