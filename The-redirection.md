@@ -20,10 +20,12 @@ Besides, the redirection is really easy to be implemented using openvivoe: in th
 
     [receiver_1]
 
-    defaultReceiveIP=(the multicast IP you want redirect)
+    defaultReceiveIP=239.192.1.10
 
     gst_sink=vivoe-redirect name=redirection1
 
 
 
-This will redirect the stream received on the receiver_1's channel to source_1's channel.
+This will redirect the stream received on the receiver_1's channel to source_1's channel. The working hre is explained by the following diagram:
+
+![openv_vivoe_redirection](https://github.com/Openwide-Ingenierie/openvivoe/assets/images/m/Openwide-Ingenierie/openvivoe/assets/images/redirection_graph.jpg)
