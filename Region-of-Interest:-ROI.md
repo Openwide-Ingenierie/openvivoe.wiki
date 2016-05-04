@@ -30,12 +30,17 @@ The second one is a scalable ROI, on a MPEG-4 video: you can notice that the vid
 Then,  the ROI can be controlled through the MIB by setting the parameters:
 * channelHorzRes
 * ChannelVertRes
+
 To change the ROI size.
+
 * channelRoiOriginTop
 * channelRoiOrigintLeft
+
 To change the origin of the ROI.
+
 * channelRoiExtentBottom
 * channelRoiExtentRight
+
 to change the ROI's zoom soze, but with conversing the same resolution.
 
 
