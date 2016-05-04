@@ -1,6 +1,14 @@
 # Principle
 Among all functionalities of open VIVOE, one of the greatest is the Region of Interest or ROI. Basically it gives the possibility to the user to zoom on the streams. 
 
+As an example, here what you get in full frame resolution:
+
+![](https://github.com/Openwide-Ingenierie/openvivoe/blob/gh-pages/assets/images/ROI_example_before.png)
+
+And now after applying the ROI:
+
+![](https://github.com/Openwide-Ingenierie/openvivoe/blob/gh-pages/assets/images/ROI_example_after.png)
+
 This can be performed on the Service Provider side, as well as on the Service User side. VIVOE defines three different types of ROI:
 * Non-Scalable ROI
 * Scalable ROI that gather two kinds of ROI together:
