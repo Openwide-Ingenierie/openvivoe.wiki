@@ -41,6 +41,4 @@ To change the origin of the ROI.
 * channelRoiExtentBottom
 * channelRoiExtentRight
 
-to change the ROI's zoom soze, but with conversing the same resolution.
-
-
+To change the ROI's zoom soze, but with conversing the same resolution.
