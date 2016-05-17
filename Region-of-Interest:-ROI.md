@@ -30,7 +30,7 @@ Here are two examples of ROI: a non-scalable and a scalable as they should be de
 
 Non-scalable:
 
-`gst_source=v4l2src device=/dev/video0 ! capsfilter caps="video/x-raw,format=I420,width=640,height=480,interlace-mode=(string)progressive,framerate=(fraction)20/1" ! vivoecrop
+`gst_source=v4l2src device=/dev/video0 ! capsfilter caps="video/x-raw,format=I420,width=640,height=480,interlace-mode=(string)progressive,framerate=(fraction)20/1" ! vivoecrop`
 
 Scalable:
 
