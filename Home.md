@@ -6,4 +6,4 @@ This is where you will find useful ressources to learn how OpenVivoe works, how 
 * To learn how to configure OpenVivoe, please visit: [vivoe mibs.conf configuration file](https://github.com/Openwide-Ingenierie/openvivoe/wiki/vivoe-mibs.conf-configuration-file) and [vivoe mibs.conf configuration file](https://github.com/Openwide-Ingenierie/openvivoe/wiki/vivoe-stream.conf-configuration-file)
 * To learn how to control the stream using SNMP, please visit: [Control stream using SNMP](https://github.com/Openwide-Ingenierie/openvivoe/wiki/Control-stream-using-SNMP) 
 * To learn how to use the redirection, please visit: [The redirection](https://github.com/Openwide-Ingenierie/openvivoe/wiki/The-redirection)
-* To learn how to use the RoI, please visit: [The RoI](https://github.com/Openwide-Ingenierie/openvivoe/wiki/Region-of-Interest:-ROI)
+* To learn how to use the RoI, please visit: [The Region of Interest: ROI](https://github.com/Openwide-Ingenierie/openvivoe/wiki/Region-of-Interest:-ROI)
