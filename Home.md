@@ -1,6 +1,6 @@
 Welcome to the openvivoe wiki!
 
-This is where you will find useful ressource to learn how OpenVivoe works, how to install it, to configure it, to use it. To learn more about this project you can go and visit our website: [OpenVivoe]([http://openwide-ingenierie.github.io/openvivoe/](http://openwide-ingenierie.github.io/openvivoe/)).
+This is where you will find useful ressources to learn how OpenVivoe works, how to install it, to configure it, to use it. To learn more about this project you can go and visit our website: [OpenVivoe]([http://openwide-ingenierie.github.io/openvivoe/](http://openwide-ingenierie.github.io/openvivoe/)).
 
 * To learn how to configure the SNMP deamon, please visit : [Configure net snmp](https://github.com/Openwide-Ingenierie/openvivoe/wiki/Configure-net-snmp)
 * To learn how to configure OpenVivoe, please visit: [vivoe mibs.conf configuration file](https://github.com/Openwide-Ingenierie/openvivoe/wiki/vivoe-mibs.conf-configuration-file) and [vivoe mibs.conf configuration file](https://github.com/Openwide-Ingenierie/openvivoe/wiki/vivoe-stream.conf-configuration-file)
