@@ -1,1 +1,1 @@
-For more information, please send a mail to: hoel.vasseur@openwide.fr.
+For more information, please send a mail to: hoel.vasseur@smile.fr.
