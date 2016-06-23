@@ -1,0 +1,3 @@
+OpenVivoe let you generates documentation for the source code, using the [Doxygen](http://www.stack.nl/~dimitri/doxygen/index.html) tool. To do so, everything has already been configured for you. After running Cmake, you will see a rule for make called "doc", just type:
+`make doc`
+And OpenVivoe will generate all the source code documentation you need in the doc folder. Two kinds of documentation is generated, one in html, the other in Latex.
