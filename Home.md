@@ -8,3 +8,4 @@ This is where you will find useful ressources to learn how OpenVivoe works, how 
 * To learn how to use the redirection, please visit: [The redirection](https://github.com/Openwide-Ingenierie/openvivoe/wiki/The-redirection)
 * To learn how to use the RoI, please visit: [The Region of Interest: ROI](https://github.com/Openwide-Ingenierie/openvivoe/wiki/Region-of-Interest:-ROI)
 * To learn how to use the camera controle, please visit: [The Camera Control](https://github.com/Openwide-Ingenierie/openvivoe/wiki/The-Camera-Control)
+* To learn how to use the camera controle, please visit: [VIVOE IP assignment scheme](https://github.com/Openwide-Ingenierie/openvivoe/wiki/VIVOE-IP-assignment-scheme)
