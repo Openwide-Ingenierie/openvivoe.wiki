@@ -34,5 +34,5 @@ When OpenVivoe uses VIVOE's IP asignement scheme, each time a new IP is set to t
 
 Here is a chart that gives an idea of how it works:
 
-
+![chart: IP conflict and resolution scheme in OpenVivoe](https://github.com/Openwide-Ingenierie/openvivoe/blob/gh-pages/assets/images/ip_conflict_resolution_scheme_chart.png)
 
