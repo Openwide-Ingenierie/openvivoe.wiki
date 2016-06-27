@@ -40,7 +40,7 @@ For the **device 1** :
 
 For the **device 2** : 
 
-    `[deviceInfo]
+    [deviceInfo]
 
     deviceUserDesc=device2
 
@@ -50,7 +50,7 @@ For the **device 2** :
 
     [receiver_1]
 
-    gst_sink=avdec_mpeg4  ! xvimagesink `
+    gst_sink=avdec_mpeg4  ! xvimagesink 
 
 Then, once OpenVivoe is launched on both devices 1 and 2. We can launched the stream thanks to device 3, the **manager**. Start the streaming from device 1.
 
