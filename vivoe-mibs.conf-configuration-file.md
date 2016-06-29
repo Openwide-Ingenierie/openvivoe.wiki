@@ -43,3 +43,10 @@ If you receive an encoding stream on the device, you should decode it before dis
 
 `gst_sink=openjpegdec ! xvimagesink`
 
+# Where to put this file
+The searching directories where OpenVivoe looks for this configuration file are:
+* `.` the working directory
+* `./conf` the conf folder which should be found from the root of OpenVivoe's clone directory
+* `$HOME/.openvivoe` a floder .vivoe in your home directory that you should create
+
+
