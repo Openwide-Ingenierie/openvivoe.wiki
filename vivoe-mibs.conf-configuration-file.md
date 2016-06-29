@@ -48,6 +48,6 @@ The searching directories where OpenVivoe looks for this configuration file are:
 * `.` the working directory
 * `./conf` the conf folder which should be found from the root of OpenVivoe's clone directory
 
-You can full fill the list of path where OpenVivoe looks for configuration file by modifying the source code in src/conf/vivoe-mib.conf.
+You can fulfill the list of path where OpenVivoe looks for configuration file by modifying the source code in src/conf/vivoe-mib.conf.
 
 
